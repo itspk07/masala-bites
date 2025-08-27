@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Masala Bites</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Masala Bites</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="menu.html" class="nav-link active">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="menu-header">
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Discover the authentic flavors of India</p>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="menu-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="starters">Starters</button>
+                <button class="category-tab" data-category="main-course">Main Course</button>
+                <button class="category-tab" data-category="breads">Breads</button>
+                <button class="category-tab" data-category="desserts">Desserts</button>
+                <button class="category-tab" data-category="beverages">Beverages</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-items">
+        <div class="container">
+            <!-- Starters -->
+            <div class="menu-section active" id="starters">
+                <div class="menu-grid">
+                    <div class="menu-card" data-dish="samosa">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop" alt="Samosa">
+                        <div class="menu-card-content">
+                            <h3>Vegetable Samosa</h3>
+                            <p class="price">₹80</p>
+                            <p class="description">Crispy pastry filled with spiced potatoes and peas</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="pakora">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="Pakora">
+                        <div class="menu-card-content">
+                            <h3>Mixed Vegetable Pakora</h3>
+                            <p class="price">₹70</p>
+                            <p class="description">Assorted vegetables dipped in spiced gram flour batter</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="chicken-tikka">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop" alt="Chicken Tikka">
+                        <div class="menu-card-content">
+                            <h3>Chicken Tikka</h3>
+                            <p class="price">₹180</p>
+                            <p class="description">Tender chicken marinated in yogurt and spices, grilled to perfection</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Course -->
+            <div class="menu-section" id="main-course">
+                <div class="menu-grid">
+                    <div class="menu-card" data-dish="butter-chicken">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="Butter Chicken">
+                        <div class="menu-card-content">
+                            <h3>Butter Chicken</h3>
+                            <p class="price">₹320</p>
+                            <p class="description">Tender chicken in rich, creamy tomato sauce with butter and cream</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="biryani">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop" alt="Biryani">
+                        <div class="menu-card-content">
+                            <h3>Hyderabadi Biryani</h3>
+                            <p class="price">₹280</p>
+                            <p class="description">Aromatic basmati rice cooked with tender meat and aromatic spices</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="paneer-butter-masala">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop" alt="Paneer Butter Masala">
+                        <div class="menu-card-content">
+                            <h3>Paneer Butter Masala</h3>
+                            <p class="price">₹260</p>
+                            <p class="description">Cottage cheese cubes in rich, creamy tomato gravy</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="dal-makhani">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="Dal Makhani">
+                        <div class="menu-card-content">
+                            <h3>Dal Makhani</h3>
+                            <p class="price">₹180</p>
+                            <p class="description">Black lentils slow-cooked with cream and butter</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Breads -->
+            <div class="menu-section" id="breads">
+                <div class="menu-grid">
+                    <div class="menu-card" data-dish="naan">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop" alt="Naan">
+                        <div class="menu-card-content">
+                            <h3>Garlic Naan</h3>
+                            <p class="price">₹40</p>
+                            <p class="description">Soft bread with garlic and herbs, baked in tandoor</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="roti">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop" alt="Roti">
+                        <div class="menu-card-content">
+                            <h3>Butter Roti</h3>
+                            <p class="price">₹25</p>
+                            <p class="description">Whole wheat bread brushed with butter</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="paratha">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="Paratha">
+                        <div class="menu-card-content">
+                            <h3>Aloo Paratha</h3>
+                            <p class="price">₹60</p>
+                            <p class="description">Stuffed bread with spiced potato filling</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-section" id="desserts">
+                <div class="menu-grid">
+                    <div class="menu-card" data-dish="gulab-jamun">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop" alt="Gulab Jamun">
+                        <div class="menu-card-content">
+                            <h3>Gulab Jamun</h3>
+                            <p class="price">₹80</p>
+                            <p class="description">Sweet milk solids soaked in rose-flavored sugar syrup</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="rasmalai">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop" alt="Rasmalai">
+                        <div class="menu-card-content">
+                            <h3>Rasmalai</h3>
+                            <p class="price">₹100</p>
+                            <p class="description">Soft cheese patties soaked in sweetened milk</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beverages -->
+            <div class="menu-section" id="beverages">
+                <div class="menu-grid">
+                    <div class="menu-card" data-dish="lassi">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="Lassi">
+                        <div class="menu-card-content">
+                            <h3>Sweet Lassi</h3>
+                            <p class="price">₹80</p>
+                            <p class="description">Refreshing yogurt-based drink with sugar and cardamom</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-dish="masala-chai">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop" alt="Masala Chai">
+                        <div class="menu-card-content">
+                            <h3>Masala Chai</h3>
+                            <p class="price">₹40</p>
+                            <p class="description">Spiced tea with milk, ginger, and aromatic spices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dish Detail Modal -->
+    <div class="dish-modal" id="dishModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img src="" alt="" id="modalImage">
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <p class="modal-description" id="modalDescription"></p>
+                    <div class="modal-actions">
+                        <a href="https://wa.me/919876543210?text=Hi! I'd like to order this dish:" class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Masala Bites</h3>
+                    <p>Bringing authentic Indian flavors to your table</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@masalabites.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Masala Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

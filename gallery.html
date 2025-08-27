@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Masala Bites</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Masala Bites</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="menu.html" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link active">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Header -->
+    <section class="gallery-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Take a virtual tour of our beautiful cafe and delicious dishes</p>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="gallery-categories">
+        <div class="container">
+            <div class="gallery-tabs">
+                <button class="gallery-tab active" data-category="all">All</button>
+                <button class="gallery-tab" data-category="interior">Interior</button>
+                <button class="gallery-tab" data-category="food">Food</button>
+                <button class="gallery-tab" data-category="ambiance">Ambiance</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid">
+        <div class="container">
+            <div class="gallery-items">
+                <!-- Interior Design Photos -->
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop" alt="Cafe Interior - Main Dining Area" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Main Dining Area</h3>
+                        <p>Spacious and elegant dining space with modern decor</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=400&fit=crop" alt="Cafe Interior - Cozy Corner" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Cozy Corner</h3>
+                        <p>Intimate seating area perfect for romantic dinners</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&h=400&fit=crop" alt="Cafe Interior - Bar Area" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Bar Area</h3>
+                        <p>Stylish bar with premium spirits and cocktails</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=400&fit=crop" alt="Cafe Interior - Outdoor Seating" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Outdoor Seating</h3>
+                        <p>Beautiful garden area for al fresco dining</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&h=400&fit=crop" alt="Cafe Interior - Kitchen View" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Kitchen View</h3>
+                        <p>Open kitchen concept showcasing culinary expertise</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&h=400&fit=crop" alt="Cafe Interior - Private Dining" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Private Dining</h3>
+                        <p>Exclusive private dining room for special occasions</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <!-- Food Photos -->
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&h=400&fit=crop" alt="Butter Chicken" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Butter Chicken</h3>
+                        <p>Our signature dish - rich and creamy</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&h=400&fit=crop" alt="Hyderabadi Biryani" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Hyderabadi Biryani</h3>
+                        <p>Aromatic rice with tender meat and spices</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=600&h=400&fit=crop" alt="Fresh Naan" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Fresh Naan</h3>
+                        <p>Hot from the tandoor oven</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=400&fit=crop" alt="Tandoori Platter" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Tandoori Platter</h3>
+                        <p>Assorted grilled meats and vegetables</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <!-- Ambiance Photos -->
+                <div class="gallery-item" data-category="ambiance">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop" alt="Evening Ambiance" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Evening Ambiance</h3>
+                        <p>Romantic lighting creates perfect atmosphere</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=400&fit=crop" alt="Live Music Night" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Live Music Night</h3>
+                        <p>Entertainment while you dine</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&h=400&fit=crop" alt="Special Events" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Special Events</h3>
+                        <p>Perfect venue for celebrations</p>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img src="" alt="" id="lightbox-image">
+        <div class="lightbox-caption">
+            <h3 id="lightbox-title"></h3>
+            <p id="lightbox-description"></p>
+        </div>
+        <button class="lightbox-nav prev" id="prevBtn">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav next" id="nextBtn">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- Book Table CTA -->
+    <section class="book-table-cta">
+        <div class="container">
+            <h2>Love What You See?</h2>
+            <p>Book a table and experience the magic of Masala Bites</p>
+            <a href="https://wa.me/919876543210?text=Hi! I'd like to book a table at Masala Bites" class="btn btn-primary" target="_blank">
+                <i class="fab fa-whatsapp"></i> Book Table Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Masala Bites</h3>
+                    <p>Bringing authentic Indian flavors to your table</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@masalabites.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Masala Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
